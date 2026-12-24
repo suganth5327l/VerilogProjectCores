@@ -43,3 +43,12 @@ always @(posedge clk) begin
         
 end  
 endmodule
+
+
+
+/*
+Guys here DMA and cache memory along with other hardware like branch prectors and schedulers are being added 
+and this also coinsides with me learning formal verification and system verilog for UVM and so 
+
+Progress is slow
+*/
