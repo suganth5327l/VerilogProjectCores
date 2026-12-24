@@ -15,4 +15,11 @@ Also fell free to use this projects if you find youselves needing it.
 
 
 
-It consist of al my verilog projects.They have gotten too big to take a screenshot and put it on linkedin.So i put it on github.
+It consist of all my verilog projects.They have gotten too big to take a screenshot and put it on linkedin.
+So i put it on github.
+
+
+## Note    update (24.12.2026)
+A large and complex work is going on now and took almost all the time of the last 6 months.
+Its big expensive and like spans 7 other disciplines so I cant show progress but the final outcome will be worth it .
+Thats it bey
